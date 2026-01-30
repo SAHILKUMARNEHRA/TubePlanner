@@ -1,3 +1,4 @@
+// Video Schema Model
 const mongoose = require('mongoose');
 
 // Define the schema for a Video
